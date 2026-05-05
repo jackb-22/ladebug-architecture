@@ -1,6 +1,6 @@
 # ladebug: Custom x86_64 Debugger (Architecture Overview)
 
-*Source code is private per university policy. This document outlines the system design and core implementation details.*
+*Source code is private per Columbia University policy. This document outlines the system design and core implementation details.*
 
 ## Overview
 `ladebug` is a C-based debugger for x86_64 Linux executables. It implements breakpoints, single-stepping, symbol resolution, and backtracing using `ptrace`, direct memory manipulation, and ELF parsing.
